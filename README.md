@@ -29,4 +29,4 @@
 Ready to get started? Head over to the releases page to download the latest version of the sniper tool:
 
 👉 **[Download from Releases](../../releases)**
-                      
+                       
